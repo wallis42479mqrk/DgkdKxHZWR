@@ -1,0 +1,15 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+shapes = ['circle', 'square', 'triangle', 'rectangle']
+animals = ['dog', 'cat', 'bird', 'elephant', 'lion']
+
+random_color = random.choice(colors)
+random_shape = random.choice(shapes)
+random_animal = random.choice(animals)
+
+print(f"The random color is: {random_color}")
+print(f"The random shape is: {random_shape}")
+print(f"The random animal is: {random_animal}")
+```
